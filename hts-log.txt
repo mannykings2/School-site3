@@ -1,0 +1,23 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 08 Sep 2025 15:41:49 at https://st.ourhtmldemo.com/new/educamb/index-2.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://st.ourhtmldemo.com/new/educamb/index-2.html -O1 "C:\Users\USER\Documents\School-site-3" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:52:56	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/testimonials.html (from https://st.ourhtmldemo.com/new/educamb/index-2.html)
+15:52:57	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/assets/css/owl.video.play.png (from https://st.ourhtmldemo.com/new/educamb/assets/css/owl.css)
+15:52:57	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/assets/css/mCSB_buttons.html (from https://st.ourhtmldemo.com/new/educamb/assets/css/scrollbar.css)
+15:52:57	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/assets/css/images/ui-icons_777620_256x240.png (from https://st.ourhtmldemo.com/new/educamb/assets/css/jquery-ui.css)
+15:52:57	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/assets/css/images/ui-icons_cc0000_256x240.png (from https://st.ourhtmldemo.com/new/educamb/assets/css/jquery-ui.css)
+15:56:34	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/shop.html (from https://st.ourhtmldemo.com/new/educamb/index-4.html)
+15:58:54	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://st.ourhtmldemo.com/new/educamb/assets/images/quiz-learning/certificate-4.jpg (from https://st.ourhtmldemo.com/new/educamb/index-8.html)
+15:59:11	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/team.html (from https://st.ourhtmldemo.com/new/educamb/about.html)
+15:59:11	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/instructor.html (from https://st.ourhtmldemo.com/new/educamb/about-3.html)
+15:59:11	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/assets/css/overlays/02.png (from https://st.ourhtmldemo.com/new/educamb/assets/css/vegas.min.css)
+15:59:11	Warning: 	Retry after error -2 (Receive Time Out) at link https://st.ourhtmldemo.com/new/educamb/assets/images/breadcrumb/breadcrumb-4.jpg (from https://st.ourhtmldemo.com/new/educamb/about-5.html)
+15:59:11	Error: 	"Not Found" (404) at link https://st.ourhtmldemo.com/new/educamb/gallery-details-1.html (from https://st.ourhtmldemo.com/new/educamb/photography-gallery-1.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 17 minutes 25 seconds : 1026 links scanned, 1013 files written (52799146 bytes overall) [42120311 bytes received at 40306 bytes/sec], 13323935 bytes transferred using HTTP compression in 196 files, ratio 16%, 8.5 requests per connection
+(10 errors, 2 warnings, 0 messages)
